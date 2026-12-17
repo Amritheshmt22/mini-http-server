@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>mini-http-server</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 3rem auto; max-width: 40rem; line-height: 1.6; }
+    code { background: #f2f2f2; padding: 0.1rem 0.3rem; border-radius: 3px; }
+    table { border-collapse: collapse; }
+    td, th { border-bottom: 1px solid #ddd; padding: 0.3rem 0.8rem; text-align: left; }
+  </style>
+</head>
+<body>
+  <h1>It works</h1>
+  <p>This page was served by a hand-written HTTP/1.1 server: the request line,
+  headers and body were parsed byte by byte, and this response was assembled the
+  same way.</p>
+  <table>
+    <tr><th>Route</th><th>What it does</th></tr>
+    <tr><td><code>GET /hello/:name</code></td><td>JSON greeting</td></tr>
+    <tr><td><code>GET /time</code></td><td>server time and uptime</td></tr>
+    <tr><td><code>POST /echo</code></td><td>echoes the body back</td></tr>
+    <tr><td><code>GET /stats</code></td><td>request count</td></tr>
+  </table>
+</body>
+</html>
